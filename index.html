@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Premium Recipe Finder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🍽 Premium Recipe Finder</h1>
+
+      <div class="controls">
+        <input type="text" id="search" placeholder="Search recipes..." />
+
+        <select id="diet">
+          <option value="">All Diets</option>
+          <option value="vegetarian">Vegetarian</option>
+          <option value="vegan">Vegan</option>
+          <option value="gluten free">Gluten Free</option>
+        </select>
+
+        <select id="cuisine">
+          <option value="">All Cuisine</option>
+          <option value="indian">Indian</option>
+          <option value="italian">Italian</option>
+          <option value="chinese">Chinese</option>
+        </select>
+
+        <button onclick="searchRecipes()">Search</button>
+      </div>
+    </header>
+
+    <div id="loader" class="loader hidden"></div>
+
+    <div id="recipes" class="grid"></div>
+
+    <!-- MODAL -->
+    <div id="modal" class="modal hidden">
+      <div class="modal-content">
+        <span onclick="closeModal()" class="close">×</span>
+
+        <img id="img" />
+        <h2 id="title"></h2>
+
+        <div id="tags"></div>
+
+        <h3>Ingredients</h3>
+        <ul id="ingredients"></ul>
+
+        <h3>Instructions</h3>
+        <div id="instructions"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
